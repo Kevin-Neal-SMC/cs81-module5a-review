@@ -19,6 +19,7 @@ function longSessions(log, minMinutes) {
     return log.filter(entry => entry.minutes > minMinutes); // .filter() will keep only entries that match the condition
 }
 // Count how many sessions had a specific mood
+// I think that the countMood function can be renamed to countSessionsByMood for clarity.
 function countMood(log, moodType) {
     return log.filter(entry => entry.mood === moodType).length; // Filter by mood and return number of matches
 }
